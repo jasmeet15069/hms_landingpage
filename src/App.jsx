@@ -8,6 +8,7 @@ import Platform from './components/Platform'
 import Features from './components/Features'
 import Benefits from './components/Benefits'
 import Solutions from './components/Solutions'
+import CaseStudies from './components/CaseStudies'
 import Integrations from './components/Integrations'
 import Security from './components/Security'
 import Testimonials from './components/Testimonials'
@@ -48,6 +49,7 @@ export default function App() {
         <Features />
         <Benefits />
         <Solutions />
+        <CaseStudies />
         <Integrations />
         <Security />
         <Testimonials />

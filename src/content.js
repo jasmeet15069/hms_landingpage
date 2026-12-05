@@ -47,6 +47,7 @@ export const nav = {
     { label: 'Platform', href: '#platform' },
     { label: 'Features', href: '#features' },
     { label: 'Solutions', href: '#solutions' },
+    { label: 'Case Studies', href: '#case-studies' },
     { label: 'Pricing', href: '#pricing' },
     { label: 'Customers', href: '#customers' },
     { label: 'FAQ', href: '#faq' },
@@ -215,6 +216,53 @@ export const solutions = [
     highlights: ['Front Desk / PMS', 'Payments', 'Channel Manager'],
   },
 ]
+
+// ---------------------------------------------------------------------------
+// Case studies — ILLUSTRATIVE outcomes (replace with verified client stories)
+// ---------------------------------------------------------------------------
+export const caseStudies = {
+  eyebrow: 'Case studies',
+  title: 'What changes after hotels switch to Serenentra.',
+  intro: 'Illustrative outcomes across the property types we serve — verified client stories added on request.',
+  items: [
+    {
+      segment: 'Independent hotel · 22 rooms',
+      title: 'Spreadsheets to one dashboard',
+      body: 'Swapped spreadsheets and phone bookings for a single PMS — reservations, housekeeping and billing finally live in one place, and the front desk moves faster.',
+      highlights: ['Faster check-in', 'No double-bookings', 'Live room status'],
+    },
+    {
+      segment: 'Boutique resort',
+      title: 'More direct bookings, lower OTA fees',
+      body: 'A branded booking engine shifted demand to direct channels, trimming OTA commission while guests enjoyed a seamless, personal booking and check-in experience.',
+      highlights: ['Direct bookings up', 'Lower OTA commission', 'Guest CRM'],
+    },
+    {
+      segment: 'Hotel group · multi-property',
+      title: 'Every property, one control room',
+      body: 'Standardized operations and group-wide reporting across locations, so owners see occupancy, revenue and performance for the whole group from a single dashboard.',
+      highlights: ['Group reporting', 'Standard ops', 'Central dashboard'],
+    },
+    {
+      segment: 'Motel · high turnover',
+      title: 'Fast turns, smarter pricing',
+      body: 'Quick check-in/out, clear housekeeping status and demand-based rates kept rooms moving and pricing in step with occupancy through peak and off-peak.',
+      highlights: ['Rapid check-out', 'Housekeeping sync', 'Dynamic rates'],
+    },
+    {
+      segment: 'Serviced apartments · long-stay',
+      title: 'Long stays without the friction',
+      body: 'Recurring billing, flexible rate plans and longer booking windows handled natively — no more fighting software built only for nightly stays.',
+      highlights: ['Recurring billing', 'Flexible rates', 'Long-stay ready'],
+    },
+    {
+      segment: 'Independent hotel · India',
+      title: 'Built for Indian hotels',
+      body: 'GST invoicing, multiple payment options and WhatsApp guest messaging worked out of the box, with responsive support whenever the team needed a hand.',
+      highlights: ['GST invoicing', 'WhatsApp messaging', 'Local payments'],
+    },
+  ],
+}
 
 // ---------------------------------------------------------------------------
 // Integrations (PRD 5.8)
