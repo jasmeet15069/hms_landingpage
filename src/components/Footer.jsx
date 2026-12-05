@@ -133,6 +133,52 @@ export default function Footer() {
             ))}
           </div>
         </div>
+
+        {/* Developer credit */}
+        <div className="mt-8 flex flex-col items-center justify-center gap-3 border-t border-cream/10 pt-6 text-center">
+          <p className="text-xs text-cream/50">
+            Developed by <span className="font-semibold text-cream/80">Jasmeet Sethi</span>
+            <span className="text-cream/40"> · Data &amp; AI Specialist</span>
+          </p>
+          <div className="flex items-center gap-5">
+            <a
+              href="https://github.com/jasmeet15069"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Jasmeet Sethi on GitHub"
+              className="text-cream/55 transition-colors hover:text-cream"
+            >
+              <Icon name="github" className="h-5 w-5" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/jasmeet-sethi-482780233/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Jasmeet Sethi on LinkedIn"
+              className="text-cream/55 transition-colors hover:text-cream"
+            >
+              <Icon name="linkedin" className="h-5 w-5" />
+            </a>
+            <a
+              href="https://instagram.com/jazz.moggingg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Jasmeet Sethi on Instagram (@jazz.moggingg)"
+              className="text-cream/55 transition-colors hover:text-cream"
+            >
+              <Icon name="instagram" className="h-5 w-5" />
+            </a>
+            <a
+              href="https://wa.me/919891475624"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Jasmeet Sethi"
+              className="text-cream/55 transition-colors hover:text-cream"
+            >
+              <Icon name="whatsapp" className="h-5 w-5" />
+            </a>
+          </div>
+        </div>
       </div>
     </footer>
   )
